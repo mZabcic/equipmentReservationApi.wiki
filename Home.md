@@ -3,40 +3,41 @@
          - Do poglavlja "Configuring Homestead" (Bez njega)
 2. Kreiraj u root folderu folder po nazivom "code", u njemu napravit git clone https://github.com/mZabcic/equipmentReservationApi.git
 3. Postavi homestead.yaml file, u folderu homestead(npr. C:\Users\mislavz\Homestead):
-`---`
-`ip: "192.168.10.10"`
-`memory: 2048`
-`cpus: 1`
-`provider: virtualbox`
+> ---
+> ip: "192.168.10.10"
+> memory: 2048
+> cpus: 1
+> provider: virtualbox
 
-`authorize: ~/.ssh/id_rsa.pub`
+> authorize: ~/.ssh/id_rsa.pub
 
-`keys:`
-    `- ~/.ssh/id_rsa`
+> keys:
+>     - ~/.ssh/id_rsa
 
-`folders:`
-    `- map: ~/code`
-      `to: /home/vagrant/code`
+> folders:
+>     - map: ~/code
+>       to: /home/vagrant/code
 
-`sites:`
-    `- map: homestead.test`
-      `to: /home/vagrant/code/equipmentReservationApi/public`
+> sites:
+>     - map: homestead.test
+>       to: /home/vagrant/code/equipment/public
 
-`databases:`
-    `- homestead`
+> databases:
+>     - homestead
 
-`# blackfire:`
-`#     - id: foo`
-`#       token: bar`
-`#       client-id: foo`
-`#       client-token: bar`
+> # blackfire:
+> #     - id: foo
+> #       token: bar
+> #       client-id: foo
+> #       client-token: bar
 
-`# ports:`
-`#     - send: 50000`
-`#       to: 5000`
-`#     - send: 7777`
-`#       to: 777`
-`#       protocol: udp`
+> # ports:
+> #     - send: 50000
+> #       to: 5000
+> #     - send: 7777
+> #       to: 777
+> #       protocol: udp
+
 4. Otiđi u homestead folder i tamo napravit u bashu ili shellu pokreni `vagrant up` ili `vagrant reload` ako si već pokrenuo vagrant
 5. Lupi naredbu "vagrant ssh" koja te spaja na virtualku
      - pomakni se u folder "/home/vagrant/code/equipmentReservationApi"
