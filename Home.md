@@ -74,4 +74,5 @@ _JWT_SECRET=Ulxa1BUS2jE1QqEzmg1y2nPovg3COMca_
 _JWT_TTL=1000_
 
 _L5_SWAGGER_GENERATE_ALWAYS=true_
+
 8. Na http://localhost:8000/api/documentation se nalazi dokumentacija API-a (Baš mi se neda to pisat tak da nije sve, najbolje je pogledat /routes/api.php - tamo su sve rute)
