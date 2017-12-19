@@ -3,7 +3,6 @@
          - Do poglavlja "Configuring Homestead" (Bez njega)
 2. Kreiraj u root folderu folder po nazivom "code", u njemu napravit git clone https://github.com/mZabcic/equipmentReservationApi.git
 3. Postavi homestead.yaml file, u folderu homestead(npr. C:\Users\mislavz\Homestead):
----
 ip: "192.168.10.10"
 memory: 2048
 cpus: 1
