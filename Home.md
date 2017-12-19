@@ -21,6 +21,7 @@ folders:
 sites:
     - map: homestead.test
       to: /home/vagrant/code/equipment/public
+
 databases:
     - homestead
 
