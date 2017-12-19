@@ -21,9 +21,9 @@ folders:
 sites:
     - map: homestead.test
       to: /home/vagrant/code/equipment/public
-
 databases:
-    - homestead
+   - homestead
+
 ---
 
 4. Otiđi u homestead folder i tamo napravit u bashu ili shellu pokreni `vagrant up` ili `vagrant reload` ako si već pokrenuo vagrant
