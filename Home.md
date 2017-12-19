@@ -3,6 +3,7 @@
          - Do poglavlja "Configuring Homestead" (Bez njega)
 2. Kreiraj u root folderu folder po nazivom "code", u njemu napravit git clone https://github.com/mZabcic/equipmentReservationApi.git
 3. Postavi homestead.yaml file, u folderu homestead(npr. C:\Users\mislavz\Homestead):
+---
 ip: "192.168.10.10"
 memory: 2048
 cpus: 1
@@ -23,8 +24,7 @@ sites:
 
 databases:
     - homestead
-
-
+---
 
 4. Otiđi u homestead folder i tamo napravit u bashu ili shellu pokreni `vagrant up` ili `vagrant reload` ako si već pokrenuo vagrant
 5. Lupi naredbu "vagrant ssh" koja te spaja na virtualku
