@@ -25,18 +25,6 @@ sites:
 databases:
     - homestead
 
-# blackfire:
-#     - id: foo
-#       token: bar
-#       client-id: foo
-#       client-token: bar
-
-# ports:
-#     - send: 50000
-#       to: 5000
-#     - send: 7777
-#       to: 777
-#       protocol: udp
 
 
 4. Otiđi u homestead folder i tamo napravit u bashu ili shellu pokreni `vagrant up` ili `vagrant reload` ako si već pokrenuo vagrant
